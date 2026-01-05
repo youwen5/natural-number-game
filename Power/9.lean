@@ -1,0 +1,11 @@
+rw [pow_two]
+repeat rw [mul_add]
+repeat rw [add_mul]
+repeat rw [← pow_two]
+rw [mul_comm]
+rw [add_assoc]
+nth_rewrite 2 [← add_assoc]
+rw [← two_mul]
+nth_rewrite 2 [add_comm]
+rw [← add_assoc, ← mul_assoc]
+rfl
